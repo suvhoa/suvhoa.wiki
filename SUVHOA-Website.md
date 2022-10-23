@@ -5,14 +5,14 @@
 - The SUVHOA website uses a template that follows some basic rules:
   - Each vertical section is a markdown file in **_posts/** directory.
     * They're sorted by 'date' (date doesn't get used anywhere else, it only serves to sort).
-  - Each vertical section has its own **color**, **header icon** (or image), **title**, and easy-to-write markdown body.
+  - Each vertical section has its own **color**, **header icon** (or image), **title**, and easy-to-write markdown **body**.
   - You _**can**_ use standard html tags/code within any of the posts/sections, but [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is really all you need to be familiar with.
 
 # Quick Start
 Need to make a quick adjustment to the site but don't have time to learn new things? No problem!
 - There are only **two areas** you really need to know about:
-  1. The `_config.yml` file controls the site title, description, etc.
-  2. The `yyyy-mm-dd-subject.md` files under `_posts/` controls the look and content of each section (home, meetings, contact, etc.).
+1. The `_config.yml` file controls the site title, description, etc.
+2. The `yyyy-mm-dd-subject.md` files under `_posts/` controls the look and content of each section (home, meetings, contact, etc.).
 
 # Changing or Adding Site Content
 
@@ -24,6 +24,10 @@ As mentioned above, the `_config.yml` file can be used to change site title, key
 ## Edit an Existing Section
 To edit an existing section, look for the corresponding `yyyy-mm-dd-subject.md` file in the `_posts/` folder.
 - An example would be `2000-01-03-meetings.md` if you wanted to update the section of the site titled `Meetings` with any new information.
+- There are a number of ways to edit a file on Github, but easiest is probably to click the 'pencil'/edit button once you are viewing the file.
+- Adjust any content (or header info).
+- Add any change notes and click the `Commit changes` button.
+  - Wait 10-15 minutes and you should see your changes go live.
 
 ## Create a New Section
 Creating a new section is a fairly straightforward process, you can even copy the contents from another section, but do keep in mind the organization highlighted below as it controls the order.
@@ -63,8 +67,9 @@ Keeping the above in mind, to create a new section:
 
 ### Important Notes
 1. The fa-icon header (located and used in any of the posts files):
-  - The property (eg. `fa-icon: paint-brush`) uses a font-awesome icon (in the example above, it is [paint-brush](http://fortawesome.github.io/Font-Awesome/icon/paint-brush/)). You can use any icon from this [font-awesome icon directory](https://fortawesome.com/sets/font-awesome-4).
-2. fa-icon header in the `home` post.
+  - The property for fa-icon (eg. `fa-icon: paint-brush`) uses a font-awesome icon (in this example, you would see [paint-brush](http://fortawesome.github.io/Font-Awesome/icon/paint-brush/)).
+  - You can use any icon from **[this font-awesome icon directory](https://fortawesome.com/sets/font-awesome-4)**.
+2. The fa-icon header in the `home` post.
   - This header is not used or needed for the first post/section of the site.
   - The first "divider" icon you see is defined in the first `home` post by using a "hidden" <span> (it's not actually hidden but you won't see the span until you begin editing the post).
     - That <span> section currently looks like:
