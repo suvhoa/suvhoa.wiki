@@ -1,4 +1,5 @@
-**Welcome to the SUVHOA documentation!**
+## Welcome
+...to the SUVHOA documentation!
 
 _Use the sidebar or table of contents below to navigate to an area of interest and learn more._
 - [[Getting Started]] _*- You are HERE. ;)_
