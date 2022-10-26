@@ -10,7 +10,7 @@ _Use the sidebar or table of contents below to navigate to an area of interest a
 - Website code is stored and executed (via Github Pages) from the files and directories in [this repository](https://github.com/suvhoa/suvhoa).
 - Mail services are hosted with [MXroute](https://mxroute.com/).
 - Domain registration, DNS, and WAF is handled by [Cloudflare](https://www.cloudflare.com/).
-- Documentation on how to use these services is maintained in the wiki of this repository. _*- You're already here!_
+- Documentation on how to use these services is maintained in the [wiki of this repository](https://github.com/suvhoa/suvhoa/wiki/Getting-Started). _*- You're already here!_
 
 ## Gaining Access
 In almost all cases, you <u>must be an SUVHOA board member or volunteer</u> with a specific need. If you believe you require access, please see the list below of accounts that you must create as a pre-requisite. Once complete, a board member or volunteer with appropriate rights will review the request, complete an invite of your account to the desired service, and assign any designated roles or permissions.
