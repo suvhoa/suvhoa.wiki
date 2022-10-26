@@ -7,7 +7,7 @@ _Use the sidebar or table of contents below to navigate to an area of interest a
 - [[SUVHOA Website]]
 
 ## List of Services
-- Website code is stored and executed (via Github Pages) from the files and directories in [this repository](https://github.com/sysadmininator/suvhoa).
+- Website code is stored and executed (via Github Pages) from the files and directories in [this repository](https://github.com/suvhoa/suvhoa).
 - Mail services are hosted with [MXroute](https://mxroute.com/).
 - Domain registration, DNS, and WAF is handled by [Cloudflare](https://www.cloudflare.com/).
 - Documentation on how to use these services is maintained in the wiki of this repository. _*- You're already here!_
