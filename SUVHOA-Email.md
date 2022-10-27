@@ -10,11 +10,13 @@
 # Domain Setup
 With the suvhoa.com domain fully migrated to Cloudflare, standard documentation for [DNS](https://mxroutedocs.com/dns/cloudflare/) and [DKIM](https://mxroutedocs.com/dns/dkim/) provided by MXroute was used to migrate/establish mail services with the provider. No special or additional steps were taken during these processes. Although the domain does not currently employ [DMARC](https://mxroutedocs.com/dns/dmarc/), it can be setup at any time if spam becomes a concern. You can verify these settings using a standard online checker such as [this one](https://dmarcian.com/domain-checker/).
 
-# Email Access (board members)
-_To be documented_
+# Email Access
+Credentials for email access and services are shared at the time of account creation. Support services for individual accounts (ie. password resets) is largely self-service using the "Forgot Password" link found on the MXRoute webmail logon page. Other administrative tasks, such as new accounts or modifying existing accounts, is currently handled by a volunteer administrator at the direction of the board.
 
 ## Webmail
-_To be documented_
+- Navigate to https://webmail.suvhoa.com.
+  - Use your @suvhoa.com email address and password to login.
+  - 🎉 
 
 ## Connecting to Gmail (or other)
 _While the instructions below are tailored to Gmail, the information contained within this should also work for a large variety of mail providers (ie. Outlook/Hotmail, Proton, iCloud, etc.)._
@@ -48,12 +50,15 @@ Before you begin, ensure that you have your @suvhoa.com email address and accoun
 - Gmail will poll your account a few times an hour on average, which means the time between when an email is sent and when it shows up in Gmail could be up to 20-30 minutes.
    - You can force an immediate poll in settings, on the “Accounts and Import” tab, in the “Check mail from other accounts” section.
 
-### Double-check everything is working
-_ THIS SECTION NEEDS CLEANUP_
-After clicking on the verification link and confirming, refresh your whole gmail tab.
+### Double-Check Everything is Working
+Typically, this section is meant to be followed after setting up your @suvhoa.com email address with Gmail or another webmail provider, but it can also be useful with the standard webmail service if you think you may be having issues sending or receiving mail.
 
-Compose a new message, and “From:” should now be a drop-down whereby you can select your new address.
-
-Go to https://www.mail-tester.com/, and use your new alias to send an email to the address shown on the page. The email should be “real”, so avoid words like test, blah, etc.
-
-Now go back to mail-tester page and click “Then check your score”. If it’s a 10 then everything worked!
+From your @suvhoa.com enabled site/service (webmail, Gmail, or other):
+- Compose a new message.
+- Ensure that the “From:” field is using your @suvhoa.com address.
+- In a separate window/tab, go to https://www.mail-tester.com.
+  - Copy the temporary email address displayed on the page.
+- Go back to your window/tab containing the new message and paste the "mail-tester" address into the "To:" field.
+  - _Important: The email you send should be “real”. Give the Subject and Body a little bit of life, maybe tell a short one or two sentence story, but <u>avoid words like test, blah, etc</u>._
+- Go back to the mail-tester window/tab and click “Then check your score”.
+  - If it’s a 10 then everything is working as expected!
