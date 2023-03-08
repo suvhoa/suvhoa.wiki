@@ -3,12 +3,28 @@
 - Currently, there are a limited number of accounts (like `info` and `poolcheck`) used for correspondence between the HOA board and members.
   - This can be expanded later on but hosting space on the account is limited by overall storage space, so some sort of automatic forwarding policy will likely be needed in order to remain sustainable.
 - Accounts have identical storage limits under MXroute as they did with HostPapa (500MB storage, 1GB/mo send/receive).
+- Accounts will be configured with a 1 year retention policy, as outlined in [Managing Email Retention](https://github.com/suvhoa/suvhoa/wiki/SUVHOA-Email#managing-email-retention).
 - The Distribution List for all HOA members is maintained by TeamHOA.
   - Mailings to HOA members is initiated by the board and conducted through TeamHOA mail services.
 - Due to account/profile limitations with MXroute, this is the only service in the SUVHOA technology stack that must be administered by @sysadmininator.
 
 # Domain Setup
 With the suvhoa.com domain fully migrated to Cloudflare, standard documentation for [DNS](https://mxroutedocs.com/dns/cloudflare/) and [DKIM](https://mxroutedocs.com/dns/dkim/) provided by MXroute was used to migrate/establish mail services with the provider. No special or additional steps were taken during these processes. Although the domain does not currently employ [DMARC](https://mxroutedocs.com/dns/dmarc/), it can be setup at any time if spam becomes a concern. You can verify these settings using a standard online checker such as [this one](https://dmarcian.com/domain-checker/).
+
+# Managing Email Retention
+By default, MXroute mailboxes don't have retention policies applied. The following procedure describes how to apply a 1 year limit. Existing SUVHOA accounts have this applied and it is highly recommended for all new mailboxes. Without it, there is a risk of storage quota being hit and mail flow stopping until the mailbox can be manually purged.
+1. Navigate to https://mail.mxlogin.com
+    - Login with the email address and account password for the specified mailbox.
+    - Ensure that `Client` is set to **MXlogin**.
+2. Once logged in, use the menu (left) to select **Settings** then **Folders** (under Mail).
+3. On the Folders screen (right/main), select the **✏️ icon (Edit option)** for the first folder, typically Inbox.
+4. Click the `Purge messages older than` dropdown and select **1 year**.
+    - Click **Update**.
+    - Click **Save** (upper right).
+5. **Repeat steps 2-4 for remaining folders** (Spam, Sent, Junk, Drafts, Archive, and Trash).
+6. **Logout** using the menu item (left).
+
+_Note: While the interface at MXlogin can be used to perform various mail activities for the account, it can be a very cluttered interface with the ability to inadvertently activate unwanted features/apps on the account. It is highly recommended to only use this interface for setting/adjusting retention policies and to use the [Webmail](https://webmail.suvhoa.com) link for general email use for a given account._
 
 # Email Access
 Credentials for email access and services are shared at the time of account creation. Support services for individual accounts (ie. password resets) is largely self-service using the "Forgot Password" link found on the MXRoute webmail logon page. Other administrative tasks, such as new accounts or modifying existing accounts, is currently handled by a volunteer administrator at the direction of the board.
