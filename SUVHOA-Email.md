@@ -32,22 +32,22 @@ Credentials for email access and services are shared at the time of account crea
 ## Webmail
 - Navigate to https://webmail.suvhoa.com.
   - Use your @suvhoa.com email address and password to login.
-  - 🎉 
+  - 📧  
 
 ## Connecting to Gmail (or other)
 _While the instructions below are tailored to Gmail, the information contained within this should also work for a large variety of mail providers (ie. Outlook/Hotmail, Proton, iCloud, etc.)._
 
 Before you begin, ensure that you have your @suvhoa.com email address and account specific password.
 
-1. In Gmail, go into settings and select the “Accounts and Import” tab.
-2. In the “Check mail from other accounts” section, click “Add a mail account”.
+1. In Gmail, go into settings and select the **Accounts and Import** tab.
+2. In the **Check mail from other accounts** section, click **Add a mail account**.
 
 
 ![](https://mxrouteprod.b-cdn.net/wp-content/uploads/2021/05/f729cdb3a8d81bd8a7cb7d582813584b4dab8035.png)
 
 ![](https://mxrouteprod.b-cdn.net/wp-content/uploads/2021/05/cb24c851a7c20da6d4a2427be80661740d10b9ed.png)
 
-- The Username field uses the full email address.
+- The `Username` field uses the **full email address**.
 
 ![](https://mxrouteprod.b-cdn.net/wp-content/uploads/2021/05/aafccd1cd9c1939617dd5d17299ba3610dedd073.png)
 
@@ -59,22 +59,22 @@ Before you begin, ensure that you have your @suvhoa.com email address and accoun
 
 ![](https://mxrouteprod.b-cdn.net/wp-content/uploads/2021/05/12547af3161f6b9ec06970af49ef46c9b4df691f.png)
 
-4. Click “Close window” as there will be a link in the email from the Gmail team.
-   1. Alternatively, especially if you are concerned the link may not work, you can leave this window open and wait for an email from the Gmail team to arrive in your @suvhoa.com mailbox (use the webmail option above to retrieve).
+4. Click **Close window** as there will be a link in the email from the Gmail team.
+   1. _Alternatively, especially if you are concerned the link may not work, you can leave this window open and wait for an email from the Gmail team to arrive in your @suvhoa.com mailbox (use the webmail option above to retrieve)._
    2. Use the code from the confirmation email to finalize the process.
 
 - Gmail will poll your account a few times an hour on average, which means the time between when an email is sent and when it shows up in Gmail could be up to 20-30 minutes.
-   - You can force an immediate poll in settings, on the “Accounts and Import” tab, in the “Check mail from other accounts” section.
+   - You can force an immediate poll in settings, on the `Accounts and Import` tab, in the _**Check mail from other accounts**_ section.
 
 ### Double-Check Everything is Working
 Typically, this section is meant to be followed after setting up your @suvhoa.com email address with Gmail or another webmail provider, but it can also be useful with the standard webmail service if you think you may be having issues sending or receiving mail.
 
-From your @suvhoa.com enabled site/service (webmail, Gmail, or other):
-- Compose a new message.
-- Ensure that the “From:” field is using your @suvhoa.com address.
-- In a separate window/tab, go to https://www.mail-tester.com.
-  - Copy the temporary email address displayed on the page.
-- Go back to your window/tab containing the new message and paste the "mail-tester" address into the "To:" field.
+From your @suvhoa.com account (webmail, Gmail, or other app):
+- **Compose a new message**.
+- Ensure that the `From:` field is using **your @suvhoa.com address**.
+- In a **separate window/tab**, go to **https://www.mail-tester.com**.
+  - **Copy the temporary email address** displayed on the page.
+- Go back to your window/tab containing the new message and **paste the mail-tester email address** into the `To:` field.
   - _Important: The email you send should be “real”. Give the Subject and Body a little bit of life, maybe tell a short one or two sentence story, but <u>avoid words like test, blah, etc</u>._
-- Go back to the mail-tester window/tab and click “Then check your score”.
-  - If it’s a 10 then everything is working as expected!
+- **Go back to the mail-tester window/tab** and click **Check your score**.
+  - _If it’s a 10 then everything is working as expected!_
